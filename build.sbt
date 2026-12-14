@@ -20,7 +20,7 @@ lazy val allScalas = List("2.12", "2.13", "3.3")
 inThisBuild(
   List(
     name         := "ZIO Query",
-    zioVersion   := "2.1.27",
+    zioVersion   := "2.1.28",
     scalaVersion := scalaV,
     developers   := List(
       Developer(
@@ -138,11 +138,11 @@ lazy val docs = project
     moduleName := "zio-query-docs",
     scalacOptions -= "-Yno-imports",
     scalacOptions -= "-Xfatal-warnings",
-    projectName                                := (ThisBuild / name).value,
-    mainModuleName                             := (zioQueryJVM / moduleName).value,
-    crossScalaVersions                         := Seq(scalaV),
-    projectStage                               := ProjectStage.ProductionReady,
-    readmeBanner                               := {
+    projectName        := (ThisBuild / name).value,
+    mainModuleName     := (zioQueryJVM / moduleName).value,
+    crossScalaVersions := Seq(scalaV),
+    projectStage       := ProjectStage.ProductionReady,
+    readmeBanner       := {
       val brandBase = "https://raw.githubusercontent.com/zio/zio-query/series/2.x/brand"
       // The README header is the logo alone. <picture> lets GitHub swap it per theme: the light
       // logo's wordmark is near-black ink, which would be invisible on GitHub's dark canvas without
